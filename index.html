@@ -247,6 +247,40 @@
             background-color: #fff;
         }
 
+        .hero-actions {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin: 0 auto 28px auto;
+        }
+
+        .hero-actions .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            min-width: 190px;
+            margin: 0;
+            padding: 12px 22px;
+            background-color: rgba(255, 255, 255, 0.88);
+            color: #111;
+            font-weight: 500;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+        }
+
+        .hero-actions .button:hover {
+            background-color: #fff;
+        }
+
+        .hero-actions .button svg {
+            width: 18px;
+            height: 18px;
+            fill: currentColor;
+            flex: 0 0 auto;
+        }
+
         .bibtex-section {
             background-color: #111;
             padding: 40px 10%;
@@ -592,6 +626,20 @@
               <h1 class="title-art"><strong>DomainShuttle</strong></h1>
             </div>
             <h2 class="title-art2">Freeform Open Domain Subject-driven Text-to-video Generation</h2>
+            <div class="hero-actions">
+                <a class="button" href="https://cn-makers.github.io/DomainShuttle/" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm7 1.5V9h5.5zM8 13h8v1.8H8zm0 3.6h8v1.8H8zm0-7.2h4v1.8H8z"></path>
+                    </svg>
+                    <span>Technical Report</span>
+                </a>
+                <a class="button" href="https://cn-makers.github.io/DomainShuttle/" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M8.7 17.3 3.4 12l5.3-5.3 1.4 1.4L6.2 12l3.9 3.9zm6.6 0-1.4-1.4 3.9-3.9-3.9-3.9 1.4-1.4 5.3 5.3zM10.2 20l2.9-16 1.8.3-2.9 16z"></path>
+                    </svg>
+                    <span>Code</span>
+                </a>
+            </div>
             
 
             <!-- Added the affiliations section -->
