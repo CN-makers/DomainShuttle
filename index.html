@@ -300,6 +300,26 @@
             font-weight: 300;
         }
 
+        .hero-video-section .description {
+            width: min(75vw, 1400px);
+            margin: 0 auto 24px auto;
+            padding: 0;
+            text-align: center;
+            line-height: 1.8;
+            font-size: 1.08em;
+            color: rgba(255, 255, 255, 0.92);
+        }
+
+        .hero-video-section .flex {
+            justify-content: center;
+            padding: 0 0 24px 0;
+        }
+
+        .hero-video-section .flex-dynamic > div {
+            width: min(75vw, 1400px);
+            margin: 0 auto;
+        }
+
         .highlight {
             color: #fff;
             font-weight: 500;
@@ -585,7 +605,25 @@
 
 
 
+        <section id="video" class="hero-video-section">
+      <div class="title" style="text-align: center;font-family: 'Alegreya'; font-size: 1.6em;">
+        Creative Usage 
+      </div>
 
+      <div class="description">
+        <strong>DomainShuttle</strong> brings the same subject to life across a wide range of realistic and imaginative worlds, producing cinematic, identity-consistent videos with rich motion and visual detail.
+      </div>
+      <div class="flex flex-dynamic">
+
+          <div class="prompt-wrap full-screen-wrap" style="position: relative;">
+              <div class="loading-placeholder">
+                  <div class="loading-text">Loading...</div>
+                  <div class="loading-icon">&#9749</div>
+              </div>
+              <video controls playsinline preload="metadata" onloadeddata="this.style.display='block'; this.previousElementSibling.style.display='none';" src="./assets/domainshuttle_video/page_video/lead_video.mp4"></video>          </div>
+
+      </div>
+  </section>
 
 
 
